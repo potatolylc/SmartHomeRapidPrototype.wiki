@@ -285,3 +285,36 @@
 * Response parameters:
 	- result: true or false
 	- message: an instruction showing whether the data have been successfully stored
+
+
+##Dynamic Data - Weather 
+
+####POST /weather/push/:userName
+* Functionality:
+	Push a user’s ambient weather information 
+	URI format:
+	http://[host:port]/[service]/weather/push/:userName/:userWifiSsid?param1=&param2=...
+* Weather information type URI format:
+	- temperatureCel
+	- lightBrightness
+	- humidity
+	- pressure
+* Request parameters:
+	- userName
+	- userWifiSsid
+* Response parameters:
+	- result: true or false
+	- message: an instruction showing whether weather information has been successfully stored
+
+
+Dynamic Data – Location
+POST /location/push/:userName/:longitude/:latitude
+* Functionality:
+	Push a user’s location information
+* Request parameters:
+	- username
+	- longitude
+	- latitude
+* Response parameters:
+	- result: true or false
+	- message: an instruction showing whether location information has been successfully stored
