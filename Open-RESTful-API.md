@@ -30,7 +30,7 @@
 	- userWifiSsid
 	- userTimestamp
 
-####POST /user/auth/:userName/:userWifiSsid/:userPassword
+####POST /user/auth
 * Functionality:
 	Get a boolean result whether login information matches
 * Request parameters:
@@ -41,7 +41,7 @@
 	- result: true or false
 	- message: an instruction showing whether user authentication is successful
 
-####POST /user/register/:userName/:userWifiSsid/:userPasswordEntity
+####POST /user/register
 * Functionality:
 	Register a new user
 * Request parameters:
@@ -95,13 +95,27 @@
 	- sensorSerialNums
 	- actuatorSerialNums
 
-####POST /device/register/:userName/:userWifiSsid/:deviceName
+####POST /device/register
 * Functionality:
 	Register a new device
 * Request parameters:
 	- userName
 	- userWifiSsid
 	- deviceName
+* Response parameters:
+	- result: true or false
+	- message: an instruction showing whether device registration is successful
+	- deviceSerialNum
+
+####POST /device/register
+* Functionality:
+	Register a new device with geospatial location
+* Request parameters:
+	- userName
+	- userWifiSsid
+	- deviceName
+	- longitude
+	- latitude
 * Response parameters:
 	- result: true or false
 	- message: an instruction showing whether device registration is successful
@@ -141,7 +155,7 @@
 	- sensorTypeNum
 	- sensorTimestamp: time when the sensor’s information was last modified
 
-####POST /sensor/register/:userName/:userWifiSsid/:deviceName/:sensorType/:sensorName
+####POST /sensor/register
 * Functionality:
 	Register a new sensor 
         Sensor type URI format is predefined and should be correctly used in case of errors. 
@@ -202,7 +216,7 @@
 	- actuatorTypeNum
 	- actuatorTimestamp: time when the sensor’s information was last modified
 
-####POST /actuator/register/:userName/:userWifiSsid/:deviceName/:actuatorType
+####POST /actuator/register
 * Functionality:
 	Register a new actuator 
 * Request parameters:
@@ -263,7 +277,7 @@
 * Response parameters:
 	- averageSensorDataValue
 
-####POST /sensorData/collect/:deviceSerialNum/:sensorName/:sensorDataValue
+####POST /sensorData/collect
 * Functionality:
 	Collect sensor data of one sensor from a device 
 * Request parameters:
@@ -274,7 +288,7 @@
 	- result: true or false
 	- message: an instruction showing whether the data have been successfully stored
 
-####POST /sensorData/collectAll/:deviceSerialNum
+####POST /sensorData/collectAll
 * Functionality:
 	Collect sensor data of all sensors from a device 
 
@@ -311,7 +325,7 @@
 
 ##Dynamic Data – Location
 
-####POST /location/push/:userName/:longitude/:latitude
+####POST /location/push
 * Functionality:
 	Push a user’s location information
 
