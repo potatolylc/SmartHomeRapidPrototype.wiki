@@ -107,7 +107,7 @@
 	- message: an instruction showing whether device registration is successful
 	- deviceSerialNum
 
-####POST /device/register
+####POST /device/registerWithGeo
 * Functionality:
 	Register a new device with geospatial location
 * Request parameters:
