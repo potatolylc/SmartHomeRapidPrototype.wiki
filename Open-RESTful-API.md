@@ -295,7 +295,7 @@
 	Push a user’s ambient weather information 
 
 	URI format:
-        _http://[host:port]/[service]/weather/push/:userName/:userWifiSsid?param1=&param2=..._
+        _http://[host:port]/[service]/weather/push?userName=[name]&userWifiSsid=[wifissid]&param1=&param2=..._
 * Weather information type URI format:
 	- temperatureCel
 	- lightBrightness
@@ -314,8 +314,12 @@
 ####POST /location/push/:userName/:longitude/:latitude
 * Functionality:
 	Push a user’s location information
+
+        URI format:
+        _http://[host:port]/[service]/location/push?userName=[name]&userWifiSsid=[wifissid]&longitude=[127.333]&latitude=[12.333]_
 * Request parameters:
 	- username
+        - userWifiSsid
 	- longitude
 	- latitude
 * Response parameters:
