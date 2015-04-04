@@ -277,6 +277,7 @@
 ####POST /sensorData/collectAll/:deviceSerialNum
 * Functionality:
 	Collect sensor data of all sensors from a device 
+
 	URI format: 
         _http://[host:port]/[service]/sensorData/collectAll/:deviceSerialNum?param1=&param2=..._
 * Request parameters:
@@ -292,6 +293,7 @@
 ####POST /weather/push/:userName
 * Functionality:
 	Push a user’s ambient weather information 
+
 	URI format:
         _http://[host:port]/[service]/weather/push/:userName/:userWifiSsid?param1=&param2=..._
 * Weather information type URI format:
