@@ -144,7 +144,21 @@
 ####POST /sensor/register/:userName/:userWifiSsid/:deviceName/:sensorType/:sensorName
 * Functionality:
 	Register a new sensor 
-        Sensor type URI format is predefined and should be correctly used in case of errors. URI format is available [here]()
+        Sensor type URI format is predefined and should be correctly used in case of errors. 
+* Sensor type URI format:
+        _- analogSound_
+        _- dust_
+        _- flame_
+        _- humidity_
+        _- lightBrightness_
+        _- raindrop_
+        _- temperatureCel_
+        _- temperatureFah_
+        _- accelerometer_
+        _- digitalTilt_
+        _- digitalVibration_
+        _- infraredMotion_
+        _- touch_
 * Request parameters:
 	- userName
 	- userWifiSsid
