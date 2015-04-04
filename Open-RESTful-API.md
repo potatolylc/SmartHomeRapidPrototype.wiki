@@ -146,19 +146,19 @@
 	Register a new sensor 
         Sensor type URI format is predefined and should be correctly used in case of errors. 
 * Sensor type URI format:
-	- analogSound
-	- dust
-	- flame
-	- humidity
-	- lightBrightness
-	- raindrop
-	- temperatureCel
-	- temperatureFah
-	- accelerometer
-	- digitalTilt
-	- digitalVibration
-	- infraredMotion
-	- touch
+	- _analogSound_
+	- _dust_
+	- _flame_
+	- _humidity_
+	- _lightBrightness_
+	- _raindrop_
+	- _temperatureCel_
+	- _temperatureFah_
+	- _accelerometer_
+	- _digitalTilt_
+	- _digitalVibration_
+	- _infraredMotion_
+	- _touch_
 * Request parameters:
 	- userName
 	- userWifiSsid
