@@ -309,8 +309,9 @@
 	- message: an instruction showing whether weather information has been successfully stored
 
 
-Dynamic Data – Location
-POST /location/push/:userName/:longitude/:latitude
+##Dynamic Data – Location
+
+####POST /location/push/:userName/:longitude/:latitude
 * Functionality:
 	Push a user’s location information
 * Request parameters:
