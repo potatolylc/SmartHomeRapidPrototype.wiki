@@ -144,6 +144,7 @@
 ####POST /sensor/register/:userName/:userWifiSsid/:deviceName/:sensorType/:sensorName
 * Functionality:
 	Register a new sensor 
+        Sensor type URI format is predefined and should be correctly used in case of errors. URI format is available [here]()
 * Request parameters:
 	- userName
 	- userWifiSsid
