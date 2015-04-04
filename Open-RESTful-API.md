@@ -56,7 +56,7 @@
 ####DELETE /user/delete/:userName/:userWifiSsid
 * Functionality:
 	Delete a user
-  * Request parameters:
+* Request parameters:
 	- userName
 	- userWifiSsid
 * Response parameters:
@@ -263,7 +263,7 @@
 * Functionality:
 	Collect sensor data of all sensors from a device 
 	URI format: 
-        http://[host:port]/[service]/sensorData/collectAll/:deviceSerialNum?param1=&param2=...
+        _http://[host:port]/[service]/sensorData/collectAll/:deviceSerialNum?param1=&param2=..._
 * Request parameters:
 	- deviceSerialNum
 	- all: check all sensors the device has and map request parameters’ names with the sensors
