@@ -293,7 +293,7 @@
 * Functionality:
 	Push a user’s ambient weather information 
 	URI format:
-	http://[host:port]/[service]/weather/push/:userName/:userWifiSsid?param1=&param2=...
+        _http://[host:port]/[service]/weather/push/:userName/:userWifiSsid?param1=&param2=..._
 * Weather information type URI format:
 	- temperatureCel
 	- lightBrightness
