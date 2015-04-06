@@ -30,7 +30,7 @@
 	- userWifiSsid
 	- userTimestamp
 
-####POST /user/auth
+####GET /user/auth/:userName/:userWifiSsid/:userPassword
 * Functionality:
 	Get a boolean result whether login information matches
 * Request parameters:
