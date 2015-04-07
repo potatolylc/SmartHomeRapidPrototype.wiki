@@ -133,18 +133,6 @@
 
 ##Sensor 
 
-####GET	/sensor/retrieve/:userName/:userWifiSsid/:deviceName/:sensorName
-* Functionality:
-	Get a unique sensor serial number 
-* Request parameters:
-	- userName
-	- userWifiSsid
-	- deviceName
-	- sensorName
-* Response parameters:
-	- result
-	- sensorSerialNum
-
 ####GET	/sensor/retrieve/:sensorSerialNum
 * Functionality:
 	Get a unique sensor’s information
@@ -182,6 +170,18 @@
 * Response parameters:
 	- result: true or false
 	- message: an instruction whether sensor registration is successful
+	- sensorSerialNum
+
+####GET	/sensor/retrieve/:userName/:userWifiSsid/:deviceName/:sensorName
+* Functionality:
+	Get a unique sensor serial number 
+* Request parameters:
+	- userName
+	- userWifiSsid
+	- deviceName
+	- sensorName
+* Response parameters:
+	- result
 	- sensorSerialNum
 
 ####DELETE /sensor/retrieve/:sensorSerialNum
