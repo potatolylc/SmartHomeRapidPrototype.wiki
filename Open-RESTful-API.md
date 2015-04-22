@@ -3,7 +3,7 @@
 
 ## Auth
 
-####GET	/auth/token/:claim/:key
+####GET	/auth/token
 * Functionality: 
 	Get an encrypted token string with a claim and a key
 * Request parameters:
@@ -17,7 +17,7 @@
 
 ## User
  
-####GET	/user/retrieve/:userName/:userWifiSsid
+####GET	/user
 * Functionality: 
 	Get a unique user’s information 
 * Request parameters:
@@ -30,7 +30,7 @@
 	- userWifiSsid
 	- userTimestamp
 
-####GET /user/auth/:userName/:userWifiSsid/:userPassword
+####GET /user/auth
 * Functionality:
 	Get a boolean result whether login information matches
 * Request parameters:
