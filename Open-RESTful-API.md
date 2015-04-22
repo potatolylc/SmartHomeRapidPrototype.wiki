@@ -270,28 +270,22 @@
 
 ##Sensor Data 
 
-####GET	/sensorData/:sensorSerialNum
+####GET	/sensorData
 * Functionality:
 	Get the list of all data of a sensor
 * Request parameters:
 	- sensorSerialNum
+	- startTime
+	- endTime
 * Response parameters:
 	- sensorDataSerialNum
 	- sensorSerialNum
 	- value
 	- sensorDataTimestamp: time when a datum is recorded
 
-####GET	/sensorData/retrieve/average/:sensorType
+####GET	/sensorData/average
 * Functionality:
-	Get average sensor data value of a sensor type
-* Request parameters:
-	- sensorType
-* Response parameters:
-	- averageSensorDataValue
-
-####GET	/sensorData/retrieve/average/:sensorSerialNum
-* Functionality:
-	Get average sensor data value of a sensor
+	Get average sensor data value of a specific sensor 
 * Request parameters:
 	- sensorSerialNum
 * Response parameters:
