@@ -325,12 +325,12 @@
 
 ##Dynamic Data - Weather 
 
-####POST /weather/push/:userName
+####POST /weather
 * Functionality:
 	Push a user’s ambient weather information 
 
 	URI format:
-        _http://[host:port]/[service]/weather/push?userName=[name]&userWifiSsid=[wifissid]&param1=&param2=..._
+        _http://[host:port]/[service]/weather?userName=[name]&userWifiSsid=[wifissid]&param1=&param2=..._
 * Weather information type URI format:
 	- temperatureCel
 	- lightBrightness
@@ -346,7 +346,7 @@
 
 ##Dynamic Data – Location
 
-####POST /location/push
+####POST /location
 * Functionality:
 	Push a user’s location information
 
