@@ -16,6 +16,18 @@
 
 
 ## User
+
+####GET	/user/:userSerialNum
+* Functionality: 
+	Get a unique user’s information 
+* Path Variables:
+	- userSerialNum
+* Response parameters:
+	- result
+	- userSerialNum
+	- userName
+	- userWifiSsid
+	- userTimestamp
  
 ####GET	/user
 * Functionality: 
@@ -69,7 +81,7 @@
 ####GET	/device/:deviceSerialNum
 * Functionality:
 	Get a unique device’s information
-* Request parameters:
+* Path Variables:
 	- deviceSerialNum
 * Response parameters:
 	- result
