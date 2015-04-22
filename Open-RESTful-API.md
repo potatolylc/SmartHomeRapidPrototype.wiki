@@ -277,6 +277,8 @@
 	- sensorSerialNum
 	- startTime
 	- endTime
+* Time format:
+	YYYY/MM/DD HH:mm:ss - 1970/01/01 00:00:00
 * Response parameters:
 	- sensorDataSerialNum
 	- sensorSerialNum
