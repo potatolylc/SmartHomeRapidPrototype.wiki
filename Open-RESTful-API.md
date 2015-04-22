@@ -107,7 +107,7 @@
 	- sensorSerialNums
 	- actuatorSerialNums
 
-####POST /device
+####POST /device - Discarded
 * Functionality:
 	Register a new device
 * Request parameters:
