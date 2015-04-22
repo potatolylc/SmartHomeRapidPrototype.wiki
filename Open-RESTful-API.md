@@ -41,7 +41,7 @@
 	- result: true or false
 	- message: an instruction showing whether user authentication is successful
 
-####POST /user/register
+####POST /user
 * Functionality:
 	Register a new user
 * Request parameters:
