@@ -154,17 +154,28 @@
 
 ##Sensor 
 
-####GET	/sensor/retrieve/:sensorSerialNum
+####GET	/sensor/:sensorSerialNum
 * Functionality:
 	Get a unique sensor’s information
-* Request parameters:
+* Path Variables:
 	- sensorSerialNum
 * Response parameters:
 	- result
 	- sensorTypeNum
 	- sensorTimestamp: time when the sensor’s information was last modified
 
-####POST /sensor/register
+####GET	/sensor
+* Functionality:
+	Get a unique sensor’s information 
+* Request parameters:
+	- deviceSerialNum
+	- sensorName
+* Response parameters:
+	- result
+	- sensorTypeNum
+	- sensorTimestamp: time when the sensor’s information was last modified
+
+####POST /sensor
 * Functionality:
 	Register a new sensor 
         Sensor type URI format is predefined and should be correctly used in case of errors. 
@@ -193,19 +204,7 @@
 	- message: an instruction whether sensor registration is successful
 	- sensorSerialNum
 
-####GET	/sensor/retrieve/:userName/:userWifiSsid/:deviceName/:sensorName
-* Functionality:
-	Get a unique sensor serial number 
-* Request parameters:
-	- userName
-	- userWifiSsid
-	- deviceName
-	- sensorName
-* Response parameters:
-	- result
-	- sensorSerialNum
-
-####DELETE /sensor/retrieve/:sensorSerialNum
+####DELETE /sensor/:sensorSerialNum
 * Functionality:
 	Delete a sensor
 * Request parameters:
@@ -217,16 +216,15 @@
 
 ##Actuator
 
-####GET	/actuator/retrieve/:userName/:userWifiSsid/:deviceName/:actuatorType
+####GET	/actuator/:actuatorSerialNum
 * Functionality:
-	Get a unique actuator ID 
+	Get a unique actuator’s information
 * Request parameters:
-	- userName
-	- userWifiSsid
-	- deviceName
-	- actuatorType: referred from Wiki – Actuator Types
+	- actuatorSerialNum
 * Response parameters:
-	- actuatorId
+	- result
+	- actuatorTypeNum
+	- actuatorTimestamp: time when the sensor’s information was last modified
 
 ####GET	/actuator/retrieve/:actuatorId
 * Functionality:
@@ -234,10 +232,11 @@
 * Request parameters:
 	- actuatorId
 * Response parameters:
+	- result
 	- actuatorTypeNum
 	- actuatorTimestamp: time when the sensor’s information was last modified
 
-####POST /actuator/register
+####POST /actuator
 * Functionality:
 	Register a new actuator 
 * Request parameters:
@@ -249,7 +248,7 @@
 	- result: true or false
 	- message: an instruction showing whether actuator registration is successful
 
-####PUT	/actuator/modify/:actuatorId/:value
+####PUT	/actuator
 * Functionality:
 	Modify an actuator’s value
 * Request parameters:
@@ -259,11 +258,11 @@
 	- result: true or false
 	- message: an instruction showing whether the actuator’s value has been successfully modified
 
-####DELETE /actuator/retrieve/:actuatorId
+####DELETE /actuator/:actuatorSerialNum
 * Functionality:
 	Delete an actuator
-* Request parameters:
-	- actuatorId
+* Path Variables:
+	- actuatorSerialNum
 * Response parameters:
 	- result: true or false
 	- message: an instruction showing whether actuator has been successfully deleted
@@ -271,7 +270,7 @@
 
 ##Sensor Data 
 
-####GET	/sensorData/retrieveList/:sensorSerialNum
+####GET	/sensorData/:sensorSerialNum
 * Functionality:
 	Get the list of all data of a sensor
 * Request parameters:
@@ -298,9 +297,9 @@
 * Response parameters:
 	- averageSensorDataValue
 
-####POST /sensorData/collect
+####POST /sensorData
 * Functionality:
-	Collect sensor data of one sensor from a device 
+	Collect sensor data of a specific sensor  
 * Request parameters:
 	- deviceSerialNum
 	- sensorName
@@ -309,15 +308,14 @@
 	- result: true or false
 	- message: an instruction showing whether the data have been successfully stored
 
-####POST /sensorData/collectAll
+####POST /sensorData/all
 * Functionality:
-	Collect sensor data of all sensors from a device 
+	Collect sensor data of all sensors from a specific device 
 
 	URI format: 
         _http://[host:port]/[service]/sensorData/collectAll/:deviceSerialNum?param1=&param2=..._
 * Request parameters:
 	- deviceSerialNum
-	- all: check all sensors the device has and map request parameters’ names with the sensors
 * Response parameters:
 	- result: true or false
 	- message: an instruction showing whether the data have been successfully stored
