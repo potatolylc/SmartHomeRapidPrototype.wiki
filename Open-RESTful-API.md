@@ -66,7 +66,7 @@
 
 ##Device
 
-####GET	/device/retrieve/:deviceSerialNum
+####GET	/device/:deviceSerialNum
 * Functionality:
 	Get a unique device’s information
 * Request parameters:
@@ -80,7 +80,7 @@
 	- sensorSerialNums
 	- actuatorSerialNums
 
-####GET	/device/retrieve/:userSerialNum/:deviceName
+####GET	/device
 * Functionality:
 	Get a unique device’s information
 * Request parameters:
@@ -95,7 +95,7 @@
 	- sensorSerialNums
 	- actuatorSerialNums
 
-####POST /device/register
+####POST /device
 * Functionality:
 	Register a new device
 * Request parameters:
@@ -107,7 +107,7 @@
 	- message: an instruction showing whether device registration is successful
 	- deviceSerialNum
 
-####POST /device/registerWithGeo
+####POST /device/geo
 * Functionality:
 	Register a new device with geospatial location
 * Request parameters:
@@ -121,7 +121,7 @@
 	- message: an instruction showing whether device registration is successful
 	- deviceSerialNum
 
-####DELETE /device/delete/:deviceSerialNum
+####DELETE /device/:deviceSerialNum
 * Functionality:
 	Delete a device
 * Request parameters:
