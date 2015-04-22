@@ -53,7 +53,7 @@
 	- message: an instruction showing whether user registration is successful
 	- userSerialNum
 
-####DELETE /user/delete/:userName/:userWifiSsid
+####DELETE /user
 * Functionality:
 	Delete a user
 * Request parameters:
