@@ -65,6 +65,15 @@
 	- message: an instruction showing whether user registration is successful
 	- userSerialNum
 
+####DELETE /user/:userSerialNum
+* Functionality:
+	Delete a user
+* Path Variables:
+	- userSerialNum
+* Response parameters:
+	- result: true or false
+	- message: an instruction whether user has been successfully deleted
+
 ####DELETE /user
 * Functionality:
 	Delete a user
@@ -136,7 +145,7 @@
 ####DELETE /device/:deviceSerialNum
 * Functionality:
 	Delete a device
-* Request parameters:
+* Path Variables:
 	- deviceSerialNum
 * Response parameters:
 	- result: true or false
