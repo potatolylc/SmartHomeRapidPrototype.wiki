@@ -286,6 +286,14 @@
 * Response parameters:
 	- averageSensorDataValue
 
+####GET /sensorData/all/latest
+* Functionality:
+	Get the lastest sensor data value set of all sensors on a specific device
+* Request parameters:
+	- deviceSerialNum
+* Response parameters:
+	- value set of all sensors on the device
+
 ####GET	/sensorData
 * Functionality:
 	Get the list of all data of a specific sensor during a time interval from startTime to endTime
