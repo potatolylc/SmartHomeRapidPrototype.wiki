@@ -306,7 +306,7 @@
 * Response parameters:
 	- sensorDataSerialNum: int
 	- sensorDataValue: Object
-	- sensorDataTimestamp: time when a datum is recorded, Date
+	- sensorDataTimestamp: time when a datum is recorded, String
 
 ####POST /sensorData
 * Functionality:
