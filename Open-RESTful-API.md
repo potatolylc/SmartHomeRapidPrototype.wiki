@@ -304,9 +304,10 @@
 * Time format:
 	YYYY/MM/DD HH:mm:ss - 1970/01/01 00:00:00
 * Response parameters:
-	- sensorDataSerialNum: int
-	- sensorDataValue: Object
-	- sensorDataTimestamp: time when a datum is recorded, String
+	- JSONArray
+	    - sensorDataSerialNum: int
+	    - sensorDataValue: Object
+	    - sensorDataTimestamp: time when a datum is recorded, String
 
 ####POST /sensorData
 * Functionality:
