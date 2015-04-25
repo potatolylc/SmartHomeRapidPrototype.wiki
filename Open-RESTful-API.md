@@ -298,15 +298,15 @@
 * Functionality:
 	Get the list of all data of a specific sensor during a time interval from startTime to endTime
 * Request parameters:
-	- sensorSerialNum
-	- startTime
-	- endTime
+	- sensorSerialNum: String
+	- startTime: String (Follow time format)
+	- endTime: String (Follow time format)
 * Time format:
 	YYYY/MM/DD HH:mm:ss - 1970/01/01 00:00:00
 * Response parameters:
-	- sensorDataSerialNum
-	- sensorDataValue
-	- sensorDataTimestamp: time when a datum is recorded
+	- sensorDataSerialNum: int
+	- sensorDataValue: Object
+	- sensorDataTimestamp: time when a datum is recorded, Date
 
 ####POST /sensorData
 * Functionality:
