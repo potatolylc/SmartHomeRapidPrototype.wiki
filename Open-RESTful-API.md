@@ -305,8 +305,7 @@
 	YYYY/MM/DD HH:mm:ss - 1970/01/01 00:00:00
 * Response parameters:
 	- sensorDataSerialNum
-	- sensorSerialNum
-	- value
+	- sensorDataValue
 	- sensorDataTimestamp: time when a datum is recorded
 
 ####POST /sensorData
