@@ -308,7 +308,7 @@
 * Request parameters:
 	- sensorSerialNum(String)
 * Response parameters:
-	- averageSensorDataValue(double)
+	- latestSensorDataValue(double)
 
 ####GET /sensorData/all/latest
 * Functionality:
