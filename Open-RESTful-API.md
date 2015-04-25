@@ -316,7 +316,7 @@
 * Request parameters:
 	- deviceSerialNum(String)
 * Response parameters:
-	- JSONArray[JSONObject]: value set of all sensors on the device
+	- JSONArray[JSONObject{sensorSerialNum, sensorName, sensorType, sensorDataValue}]: value set of all sensors on the device
 
 ####GET	/sensorData
 * Functionality:
