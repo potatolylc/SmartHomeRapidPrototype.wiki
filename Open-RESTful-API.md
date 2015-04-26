@@ -380,7 +380,7 @@
         _http://[host:port]/[service]/location/push?userName=[name]&userWifiSsid=[wifissid]&longitude=[127.333]&latitude=[12.333]_
 * Request parameters:
 	- username(String)
-        - userWifiSsid(String)
+	- userWifiSsid(String)
 	- longitude(double)
 	- latitude(double)
 * Response parameters:
