@@ -365,7 +365,7 @@
 	Push a user’s ambient weather information 
 
 	URI format:
-        _http://[host:port]/[service]/weather?userName=[name]&userWifiSsid=[wifissid]&param1=&param2=..._
+        _http://[host:port]/[service]/weather?userName=[name]&userWifiSsid=[wifissid]&[weatherInfoType]1=[weather info type]&[weatherInfoType]2=[weather info type]..._
 * Weather information type URI format:
 	- temperatureCel
 	- lightBrightness
