@@ -66,8 +66,7 @@
 	- userWifiSsid(String)
 	- userPasswordEntity(String):
 * Response parameters:
-	- result(boolean)
-	- message(String): an instruction showing whether user registration is successful
+	none
 
 ####DELETE /user/:userSerialNum
 * Functionality:
@@ -134,9 +133,7 @@
 	- userWifiSsid(String)
 	- deviceName(String)
 * Response parameters:
-	- result(boolean)
-	- message(String): an instruction showing whether device registration is successful
-	- deviceSerialNum(String)
+	none
 
 ####POST /device/geo
 * Functionality:
@@ -148,9 +145,7 @@
 	- longitude(double)
 	- latitude(double)
 * Response parameters:
-	- result(boolean)
-	- message(String): an instruction showing whether device registration is successful
-	- deviceSerialNum(String)
+	none
 
 ####DELETE /device/:deviceSerialNum
 * Functionality:
@@ -269,8 +264,7 @@
 	- deviceName
 	- actuatorType: referred from Wiki – Actuator Types
 * Response parameters:
-	- result: true or false
-	- message: an instruction showing whether actuator registration is successful
+	none
 
 ####PUT	/actuator
 * Functionality:
@@ -341,8 +335,7 @@
 	- sensorName(String)
 	- sensorDataValue(double)
 * Response parameters:
-	- result(boolean)
-	- message(String): an instruction showing whether the data have been successfully stored
+	none
 
 ####POST /sensorData/all
 * Functionality:
@@ -354,8 +347,7 @@
 	- deviceSerialNum(String)
 	- sensor name list...
 * Response parameters:
-	- result(boolean)
-	- message(String): an instruction showing whether the data have been successfully stored
+	none
 
 
 ##Dynamic Data - Weather 
@@ -375,8 +367,7 @@
 	- userName(String)
 	- userWifiSsid(String)
 * Response parameters:
-	- result(boolean)
-	- message(String): an instruction showing whether weather information has been successfully stored
+	none
 
 
 ##Dynamic Data – Location
@@ -393,5 +384,4 @@
 	- longitude(double)
 	- latitude(double)
 * Response parameters:
-	- result(boolean)
-	- message(String): an instruction showing whether location information has been successfully stored
+	none
