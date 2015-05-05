@@ -1,4 +1,4 @@
-# Smart Home Rapid Prototype Open RESTful API
+# Smart Home Rapid Prototype RESTful API
 
 
 ## Auth
