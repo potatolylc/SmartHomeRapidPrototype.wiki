@@ -1,0 +1,1 @@
+Smart Home Rapid Prototype WebSocket API
