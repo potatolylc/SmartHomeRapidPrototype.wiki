@@ -6,6 +6,7 @@
 ##### OR
 ##### _ws://[host:port]/[service_name]/webSocket (For WebSocket over SockJS)_
 
+
 #### SUBSCRIBE /queue/isNearHome
 * Functionality:
 	Register a specific user to the specified destination '/queue/isNearHome'
