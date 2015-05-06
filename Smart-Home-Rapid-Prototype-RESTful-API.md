@@ -1,9 +1,8 @@
 # Smart Home Rapid Prototype RESTful API
 
 
-#### The base URL follows this format:
-
-#### _http://[host:port]/[service_name]_
+##### The base URL follows this format:
+##### _http://[host:port]/[service_name]_
 
 ## Auth
 
