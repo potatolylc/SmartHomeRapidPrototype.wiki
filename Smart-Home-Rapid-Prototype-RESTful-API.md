@@ -1,6 +1,9 @@
 # Smart Home Rapid Prototype RESTful API
 
 
+The base URL follows this format:
+_http://[host:port]/[service_name]
+
 ## Auth
 
 ####GET	/auth/token
@@ -342,7 +345,7 @@
 	Collect sensor data of all sensors from a specific device 
 
 	URI format: 
-        _http://[host:port]/[service]/sensorData/collectAll/:deviceSerialNum?param1=&param2=..._
+        _http://[host:port]/[service_name]/sensorData/collectAll/:deviceSerialNum?param1=&param2=..._
 * Request parameters:
 	- deviceSerialNum(String)
 	- sensor name list...
@@ -357,7 +360,7 @@
 	Push a user’s ambient weather information 
 
 	URI format:
-        _http://[host:port]/[service]/weather?userName=[name]&userWifiSsid=[wifissid]&[weatherInfoType]1=[weather info type]&[weatherInfoType]2=[weather info type]..._
+        _http://[host:port]/[service_name]/weather?userName=[name]&userWifiSsid=[wifissid]&[weatherInfoType]1=[weather info type]&[weatherInfoType]2=[weather info type]..._
 * Weather information type URI format:
 	- temperatureCel
 	- lightBrightness
@@ -377,7 +380,7 @@
 	Push a user’s location information
 
         URI format:
-        _http://[host:port]/[service]/location?userName=[name]&userWifiSsid=[wifissid]&longitude=[127.333]&latitude=[12.333]_
+        _http://[host:port]/[service_name]/location?userName=[name]&userWifiSsid=[wifissid]&longitude=[127.333]&latitude=[12.333]_
 * Request parameters:
 	- username(String)
 	- userWifiSsid(String)
