@@ -1,11 +1,10 @@
 # Smart Home Rapid Prototype WebSocket API
 
 
-The base URL follows this format:
-
-_ws://[host:port]/[service_name]/socket (For general WebSocket)_
+##### The base URL follows this format:
+##### _ws://[host:port]/[service_name]/socket (For general WebSocket)_
 OR
-_ws://[host:port]/[service_name]/webSocket (For WebSocket over SockJS)_
+##### _ws://[host:port]/[service_name]/webSocket (For WebSocket over SockJS)_
 
 #### SUBSCRIBE /queue/isNearHome
 * Functionality:
