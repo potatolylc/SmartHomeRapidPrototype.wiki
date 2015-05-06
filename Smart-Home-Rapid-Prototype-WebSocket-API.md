@@ -2,9 +2,10 @@
 
 
 The base URL follows this format:
-_ws://[host:port]/[service_name]/socket (For general WebSocket)
+
+_ws://[host:port]/[service_name]/socket (For general WebSocket)_
 OR
-_ws://[host:port]/[service_name]/webSocket (For WebSocket over SockJS)
+_ws://[host:port]/[service_name]/webSocket (For WebSocket over SockJS)_
 
 #### SUBSCRIBE /queue/isNearHome
 * Functionality:
