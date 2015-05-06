@@ -1,5 +1,5 @@
 # Smart Home Rapid Prototype RESTful API
-[baidu](http://www.baidu.com)
+
 
 ##### The base URL follows this format:
 ##### _http://[host:port]/[service_name]_
