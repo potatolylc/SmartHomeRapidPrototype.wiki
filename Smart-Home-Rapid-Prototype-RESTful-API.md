@@ -164,7 +164,7 @@
 
 ####GET	/sensor/:sensorSerialNum
 * Functionality:
-	Get a specific sensor’s information
+	Get a specific sensor’s information with the sensor serial number
 * Timestamp format:
 	YYYY/MM/DD HH:mm:ss - 1970/01/01 00:00:00
 * Path Variables:
@@ -179,7 +179,7 @@
 
 ####GET	/sensor
 * Functionality:
-	Get a specific sensor’s information 
+	Get a specific sensor’s information with the attached device's serial number and the sensor name
 * Timestamp format:
 	YYYY/MM/DD HH:mm:ss - 1970/01/01 00:00:00
 * Request parameters:
@@ -236,36 +236,51 @@
 
 ####GET	/actuator/:actuatorSerialNum
 * Functionality:
-	Get a unique actuator’s information
+	Get a unique actuator’s information with the actuator serial number
 * Timestamp format:
 	YYYY/MM/DD HH:mm:ss - 1970/01/01 00:00:00
-* Request parameters:
-	- actuatorSerialNum
+* Path Variables:
+	- actuatorSerialNum(String): actuator serial number
 * Response parameters:
-	- result
-	- actuatorTypeNum
-	- actuatorTimestamp: time when the sensor’s information was last modified
+	- result(boolean): true or false
+	- actuatorSerialNum(String)
+	- deviceSerialNum(String): the attached device's serial number
+	- actuatorName(String)
+	- actuatorTypeNum(int)
+	- actuatorTimestamp(String): time when the sensor’s information was last modified
 
-####GET	/actuator/retrieve/:actuatorId
+####GET	/actuator
 * Functionality:
-	Get a unique actuator’s information
+	Get a unique actuator’s information with the attached device's serial number and actuator name
 * Timestamp format:
 	YYYY/MM/DD HH:mm:ss - 1970/01/01 00:00:00
 * Request parameters:
-	- actuatorId
+	- deviceSerialNum(String)
+	- actuatorName(String)
 * Response parameters:
-	- result
-	- actuatorTypeNum
-	- actuatorTimestamp: time when the sensor’s information was last modified
+	- result(boolean): true or false
+	- actuatorSerialNum(String)
+	- deviceSerialNum(String): the attached device's serial number
+	- actuatorName(String)
+	- actuatorTypeNum(int)
+	- actuatorTimestamp(String): time when the sensor’s information was last modified
 
 ####POST /actuator
 * Functionality:
 	Register a new actuator 
+* Actuator type URI format:
+	- _lightBrightness_
+	- _temperatureCel_
+	- _temperatureFah_
+	- _humidity_
+	- _TVVolume_
+	- _TVChannel_
 * Request parameters:
-	- userName
-	- userWifiSsid
-	- deviceName
-	- actuatorType: referred from Wiki – Actuator Types
+	- userName(String)
+	- userWifiSsid(String)
+	- deviceName(String)
+	- actuatorType(String) 
+	- actuatorName(String)
 * Response parameters:
 	none
 
