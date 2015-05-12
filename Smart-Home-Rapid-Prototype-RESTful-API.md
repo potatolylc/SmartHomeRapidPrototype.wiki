@@ -217,10 +217,7 @@
 	- deviceName(String)
 	- sensorType(String)
 	- sensorName(String)
-* Response parameters:
-	- result(boolean)
-	- message(String): an instruction whether sensor registration is successful
-	- sensorSerialNum(String)
+* Response parameters: none
 
 ####DELETE /sensor/:sensorSerialNum
 * Functionality:
