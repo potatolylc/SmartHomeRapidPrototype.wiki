@@ -76,9 +76,7 @@
 	Delete a user
 * Path Variables:
 	- userSerialNum(int)
-* Response parameters:
-	- result(boolean)
-	- message(String): an instruction whether user has been successfully deleted
+* Response parameters: none
 
 ####DELETE /user
 * Functionality:
@@ -86,9 +84,7 @@
 * Request parameters:
 	- userName(String)
 	- userWifiSsid(String)
-* Response parameters:
-	- result(boolean)
-	- message(String): an instruction whether user has been successfully deleted
+* Response parameters: none
 
 
 ##Device
@@ -155,9 +151,7 @@
 	Delete a device
 * Path Variables:
 	- deviceSerialNum
-* Response parameters:
-	- result: true or false
-	- message: an instruction showing whether device has been successfully deleted
+* Response parameters: none
 
 
 ##Sensor 
@@ -224,9 +218,7 @@
 	Delete a sensor
 * Request parameters:
 	- sensorSerialNum(String)
-* Response parameters:
-	- result(boolean)
-	- message(String): an instruction whether sensor has been successfully deleted
+* Response parameters: none
 
 
 ##Actuator
@@ -296,9 +288,7 @@
 	Delete an actuator
 * Path Variables:
 	- actuatorSerialNum
-* Response parameters:
-	- result: true or false
-	- message: an instruction showing whether actuator has been successfully deleted
+* Response parameters: none
 
 
 ##Sensor Data 
