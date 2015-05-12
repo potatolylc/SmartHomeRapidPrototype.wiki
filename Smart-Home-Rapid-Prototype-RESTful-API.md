@@ -270,8 +270,8 @@
 	- _temperatureCel_
 	- _temperatureFah_
 	- _humidity_
-	- _TVVolume_
-	- _TVChannel_
+	- _tvVolume_
+	- _tvChannel_
 * Request parameters:
 	- userName(String)
 	- userWifiSsid(String)
